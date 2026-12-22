@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/noble-badger-68-6937/lantern-bay-grand-prix/reward.svg)](https://make.fun/c/best-kart-racer-game-20261222-1600)
 
 A pseudo-3D kart racer at sunset on a lagoon causeway, entered in the
-[make.fun best kart racer game competition](https://make.fun/c/best-kart-racer-game-20261222-1600).
+[make.fun best kart racer game competition](https://make.fun/c/best-kart-racer-game-20261222-1600)
+([bounty page](https://make.fun/bounty/best-kart-racer-game-20261222-1600)).
 Eight karts, three laps, glowing paper lanterns, palms, grandstands, a
 lighthouse hairpin, hot-air balloons — and a chequered line to cross first.
 
